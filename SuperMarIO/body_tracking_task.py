@@ -65,7 +65,7 @@ def displayWebcam(frame, markerList):
     if showAnonymization:
         frame = displayAnonymization(frame, markerList)
     mirrored_frame = cv2.flip(frame, 1)
-    # cv2.imshow('Webcam Feed', mirrored_frame)
+    cv2.imshow('Webcam Feed', mirrored_frame)
     mirrored_frame = cv2.resize(mirrored_frame, (280, 213))
     mirrored_frame = cv2.cvtColor(mirrored_frame, cv2.COLOR_BGR2RGB)
     global playerFrame
